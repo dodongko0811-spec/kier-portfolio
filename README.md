@@ -4,8 +4,8 @@ React portfolio for Kier Anticuando, featuring real client sites, practice proje
 
 ## Live Site
 
+- Portfolio deployed on Firebase Hosting
 - GitHub repo: https://github.com/dodongko0811-spec/kier-portfolio
-- Vercel preview: https://portpolyou-e3i4infr4-kierwa.vercel.app
 
 ## Projects Featured
 
@@ -16,10 +16,15 @@ React portfolio for Kier Anticuando, featuring real client sites, practice proje
 - BrightPath Learning Center
 - Soluna Cafe
 
+## Live Practice Links
+
+- BrightPath Learning Center: https://brightpath-learning-center.web.app/
+- Soluna Cafe: https://soluna-cafe-web-20260417.web.app/
+
 ## Project Types
 
 - Client sites for real businesses
-- Practice projects built with React, Firebase, GitHub, and AI assistance
+- Practice projects built with React, Firebase Hosting, GitHub, and AI assistance
 - Future work placeholders for upcoming additions
 
 ## Tech Stack
