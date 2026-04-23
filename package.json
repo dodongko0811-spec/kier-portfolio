@@ -1,5 +1,6 @@
 {
   "name": "web-developer-portfolio",
+  "description": "A React portfolio for Kier Anticuando, featuring client sites, practice projects, and contact info.",
   "private": true,
   "version": "1.0.0",
   "type": "module",

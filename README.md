@@ -1,0 +1,44 @@
+# Kier Anticuando Portfolio
+
+React portfolio for Kier Anticuando, featuring real client sites, practice projects, and a clean contact section.
+
+## Live Site
+
+- GitHub repo: https://github.com/dodongko0811-spec/kier-portfolio
+- Vercel preview: https://portpolyou-e3i4infr4-kierwa.vercel.app
+
+## Projects Featured
+
+- StreetKings Auto Painting & Detailing Center
+- PrimeSteps Learning Hub
+- B&W Customized Furnitures
+- Hire Tax Advocates
+- BrightPath Learning Center
+- Soluna Cafe
+
+## Project Types
+
+- Client sites for real businesses
+- Practice projects built with React, Firebase, GitHub, and AI assistance
+- Future work placeholders for upcoming additions
+
+## Tech Stack
+
+- React
+- Vite
+- Firebase hosting for practice projects
+- GitHub for version control
+- WordPress, GoDaddy Website Builder, custom HTML, and JavaScript for client work
+
+## Local Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```
