@@ -958,6 +958,12 @@ a {
   margin: 14px auto 28px;
 }
 
+.contact-note {
+  margin-top: 18px !important;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
 .reveal {
   opacity: 0;
   transform: translateY(16px);

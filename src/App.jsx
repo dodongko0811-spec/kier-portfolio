@@ -566,6 +566,11 @@ function App() {
               Email Me
             </a>
           </Reveal>
+          <Reveal delay={0.28}>
+            <p className="contact-note">
+              Practice projects are deployed on Firebase Hosting and tracked in GitHub.
+            </p>
+          </Reveal>
         </section>
       </main>
     </div>

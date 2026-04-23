@@ -47,3 +47,9 @@ npm run dev
 ```bash
 npm run build
 ```
+
+## How I Deploy
+
+- Practice projects are deployed to Firebase Hosting.
+- Client work is documented in the portfolio and connected through GitHub for version control.
+- I keep the README and project descriptions updated whenever a new real project is added.
